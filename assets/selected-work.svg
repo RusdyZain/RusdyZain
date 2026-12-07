@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="435" viewBox="0 0 1200 435" role="img" aria-labelledby="title desc">
+  <title id="title">Selected work</title>
+  <desc id="desc">AkuSehat, Munasabahku, AyoTani, Wash U Laundry, and Sigap</desc>
+  <defs>
+    <linearGradient id="base" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0C1027"/><stop offset="1" stop-color="#191A43"/></linearGradient>
+    <linearGradient id="highlight" x1="0" x2="1"><stop stop-color="#6CF3D5"/><stop offset="1" stop-color="#A887FF"/></linearGradient>
+    <clipPath id="round"><rect width="1200" height="435" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="435" fill="url(#base)"/>
+    <path d="M0 72H1200" stroke="#A2A9DC" stroke-opacity=".25"/>
+    <text x="35" y="45" fill="#D9DEFB" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="2">SELECTED / PRODUCTS</text>
+    <text x="1160" y="45" fill="#7F89BF" font-family="monospace" font-size="15" text-anchor="end">01 — 05</text>
+    <g fill="#131A36" stroke="#7779AB" stroke-opacity=".45" stroke-width="1.5">
+      <rect x="30" y="96" width="362" height="145" rx="18"/>
+      <rect x="419" y="96" width="362" height="145" rx="18"/>
+      <rect x="808" y="96" width="362" height="145" rx="18"/>
+      <rect x="30" y="262" width="558" height="145" rx="18"/>
+      <rect x="613" y="262" width="557" height="145" rx="18"/>
+    </g>
+    <g font-family="monospace" font-size="16" font-weight="700" fill="#7CDCE0">
+      <text x="53" y="126">01 /</text><text x="442" y="126">02 /</text><text x="831" y="126">03 /</text>
+      <text x="53" y="292">04 /</text><text x="637" y="292">05 /</text>
+    </g>
+    <g font-family="Arial,Helvetica,sans-serif" font-weight="700" fill="#F2F3FF" font-size="32">
+      <text x="53" y="194">AkuSehat</text><text x="442" y="194">Munasabahku</text><text x="831" y="194">AyoTani</text>
+      <text x="53" y="360">Wash U Laundry</text><text x="637" y="360">Sigap</text>
+    </g>
+    <g fill="none" stroke="#83DEDF" stroke-opacity=".78" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M317 177h10l7-12 9 27 8-15h13"/>
+      <path d="M739 163a24 24 0 1 1-18-30 26 26 0 0 0 18 30z"/>
+      <path d="M1089 186c-2-25 12-42 46-48 1 33-15 49-46 48z"/><path d="M1087 189c12-16 27-29 44-38"/>
+      <circle cx="521" cy="342" r="19"/><circle cx="545" cy="319" r="9"/><circle cx="553" cy="356" r="6"/>
+      <path d="M1099 308l-12 29h17l-11 30 35-40h-18l12-19z"/>
+    </g>
+    <g stroke="url(#highlight)" stroke-width="4" stroke-linecap="round">
+      <path d="M53 214h52"/><path d="M442 214h52"/><path d="M831 214h52"/><path d="M53 380h52"/><path d="M637 380h52"/>
+    </g>
+  </g>
+</svg>
